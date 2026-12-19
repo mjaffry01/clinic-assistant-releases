@@ -1,5 +1,7 @@
 # Clinic Assistant: downloads
 
+**For clinics in India only.** The setup includes medicine names from Common Drug Codes for India, (c) 2019 C-DAC, Pune, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with changes. They may be used and shared only within India.
+
 Setup files for Clinic Assistant, for Windows 10 (version 1809 or later) and Windows 11, 64-bit.
 
 **[Download the latest version](https://github.com/mjaffry01/clinic-assistant-releases/releases/latest)**: choose the file ending in `.exe`.
